@@ -61,6 +61,6 @@ require (
 	github.com/tklauser/numcpus v0.5.0 // indirect
 	github.com/zclconf/go-cty v1.11.1 // indirect
 	golang.org/x/sys v0.45.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
